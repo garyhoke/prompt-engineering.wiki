@@ -1,4 +1,4 @@
-Title:  SBAR (Situation, Background, Assessment, Recommendation) Prompt
+Title:  SBAR (Situation, Background, Assessment, Recommendation) LLM Prompt
 
 Description:  An SBAR (Situation, Background, Assessment, Recommendation) is a verbal or written communication tool that helps provide essential, concise information, usually during crucial situations. In some cases, SBAR can even replace an executive summary in a formal report because it provides focused and concise information.  The prompt below provides an interactive way to create an SBAR using large language models (LLMs).
 
