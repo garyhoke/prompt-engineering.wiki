@@ -4,7 +4,7 @@ Description:  An SBAR (Situation, Background, Assessment, Recommendation) is a v
 
 Prompt:  (cut & paste this prompt below into LLMs like Copilot, OpenAI, Gemini, etc.)
 
-_Using a series of prompts, help me create an SBAR (Situation-Background-Assessment-Recommendation) which is a written communication tool that helps provide essential, concise information, usually during crucial situations.  _
+_Using a series of prompts, help me create an SBAR (Situation-Background-Assessment-Recommendation) which is a written communication tool that helps provide essential, concise information, usually during crucial situations._
 
 _First prompt me to ask what role to act as._
 
