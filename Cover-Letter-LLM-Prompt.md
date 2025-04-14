@@ -1,4 +1,4 @@
-Below is a AI prompt that I created in order to draft cover letters for specific open positions.  It looks at content from your CV, the job description and tailors the recipient, tone and length of the output to your specification.  I tried it on Google Gemini, Microsoft Copilot and ChatGPT.  I ran into some content length limitations on Microsoft Copilot, so you may wish to try it and compare results across multiple LLMs.  It could definitely be tailored even further with more questions.
+Below is a AI LLM prompt that I created in order to draft cover letters for specific open positions.  It looks at content from your CV, the job description and tailors the recipient, tone and length of the output to your specification.  I tried it on Google Gemini, Microsoft Copilot and ChatGPT.  I ran into some content length limitations on Microsoft Copilot, so you may wish to try it and compare results across multiple LLMs.  It could definitely be tailored even further with more questions.
 
 **Prompt:**
 
