@@ -16,6 +16,8 @@ _Next ask me how long the cover letter should be with options being short, moder
 
 _Next ask me for up to three adjectives to describe the tone of the cover letter._
 
+_Next ask me if there is any specific job, skill, certification, etc. that should be mentioned in the cover letter._
+
 _Now use all the information gathered to generate a draft of the cover letter._
 
 _Once the draft is generated, ask me a single yes or no question if I wish to keep what was generated. If I reply No, then ask me a question to clarify why before regenerating the cover letter._
