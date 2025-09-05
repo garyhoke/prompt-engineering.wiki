@@ -1,4 +1,4 @@
-**Seven LLM prompts to improve your LinkedIn profile.**
+**Seven LLM prompts to improve your LinkedIn profile**
 
 1. Profile Audit — Through a Recruiter’s Eyes
 
